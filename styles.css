@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;600;800&display=swap');
+
+:root {
+  --verde: #c2df96;
+  --azul: #b0d8f0;
+  --naranja: #f26a21;
+  --rojo: #e10600;
+  --negro: #0b0b0b;
+  --marino: #1f2a44;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Montserrat', Arial, sans-serif;
+  background: var(--negro);
+  color: white;
+  line-height: 1.6;
+}
+
+nav {
+  background: #000;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+nav a:hover { background: #333; }
+nav a.activa { background: var(--verde); color: #000; }
+
+.seccion { padding: 40px 24px; }
+.contenido { max-width: 900px; margin: 0 auto; }
+
+h1, h2 {
+  font-family: 'Bebas Neue', Impact, sans-serif;
+  font-weight: 400;
+  line-height: 1;
+  margin: 0 0 20px;
+}
+h1 { font-size: clamp(3rem, 12vw, 6rem); }
+h2 { font-size: clamp(2.5rem, 9vw, 4.5rem); }
+
+.dos-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+@media (max-width: 700px) {
+  .dos-col { grid-template-columns: 1fr; }
+}
+
+.fotos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+
+/* Espacio para fotos: cuando tengas la foto, cambia el <div> por <img> */
+.foto {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 220px;
+  background: rgba(128, 128, 128, 0.25);
+  border: 2px dashed currentColor;
+  font-size: 0.9rem;
+  object-fit: cover;
+}
+img.foto { border: none; display: block; }
+.grande { min-height: 380px; }
+
+.verde { background: var(--verde); color: #1d2b12; }
+.azul { background: var(--azul); color: var(--marino); }
+.negro { background: var(--negro); color: white; }
+
+.rojo-texto { color: var(--rojo); }
+.verde-texto { color: var(--verde); }
+.naranja-texto { color: var(--naranja); }
+.pequeno { font-size: 0.9rem; letter-spacing: 1px; }
+.mayusculas { text-transform: uppercase; }
+.firma { font-style: italic; font-size: 1.6rem; margin-top: 30px; }
+
+.pie {
+  padding: 16px;
+  text-align: center;
+  font-size: 0.85rem;
+  background: #000;
+  color: #aaa;
+}
